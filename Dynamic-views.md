@@ -1,4 +1,4 @@
-Once you've set up partials, you can call them from wherever, which greatly reduces potential errors. Let's say we want to include the form from the partials-example in our webpage. We want a header above and a footer below. A lot of templating languages make you do this:
+Once you've set up [partials](Partials), you can call them from wherever, which greatly reduces potential errors. Let's say we want to include the form from the partials-example in our webpage. We want a header above and a footer below. A lot of templating languages make you do this:
 ```html
 #include("/path/to/header")
 #setTitle("Signup page")
