@@ -27,3 +27,5 @@ Becomes this HTML:
     </body>
 <html>
 ```
+
+It's literally impossible to forget to close a div, mistype an attribute name, or forget an attribute quote! Remember to include the C# wrapping code though, dotnet2html is not a template language, all files are .cs.
